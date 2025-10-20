@@ -1,9 +1,9 @@
 <?php
 // Database Connection
 $servername = "localhost";
-$username   = "root";   // আপনার MySQL username
-$password   = "";       // আপনার MySQL password (xampp এ সাধারণত ফাঁকা থাকে)
-$dbname     = "job_portal";
+$username   = "root";   
+$password   = "";       
+$dbname     = "job_app";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
 

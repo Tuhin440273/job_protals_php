@@ -1,7 +1,7 @@
 <?php
 include "db.php";
 
-// যদি ফর্ম সাবমিট হয়
+
 if (isset($_POST['update'])) {
     $id = $_POST['id'];
     $name = $_POST['name'];
@@ -30,7 +30,7 @@ if (isset($_POST['update'])) {
     }
 }
 
-// প্রথমে ডাটা ফেচ করে দেখাবে
+
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
     $result = $conn->query("SELECT * FROM applicants WHERE id=$id");

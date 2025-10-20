@@ -7,7 +7,7 @@ if (isset($_GET['id'])) {
     $sql = "DELETE FROM applicants WHERE id=$id";
     if ($conn->query($sql) === TRUE) {
         echo "✅ Record deleted successfully!";
-        header("Location: view.php"); // ডিলিটের পরে view.php তে রিডাইরেক্ট করবে
+        header("Location: view.php"); 
         exit;
     } else {
         echo "❌ Error deleting record: " . $conn->error;

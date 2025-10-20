@@ -2,7 +2,7 @@
 $servername ="localhost";
 $username = "root";
 $password ="";
-$database ="job_protals";
+$database ="job_app";
 
 $conn = new mysqli($servername, $username,$password,$database);
 

@@ -3,7 +3,7 @@
 $servername = "localhost"; 
 $username   = "root";   
 $password   = "";       
-$dbname     = "job_portal";
+$dbname     = "job_app";
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname);
@@ -13,7 +13,7 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
-// Collect form data
+// Collect form data safely
 $applicant_name   = $_POST['applicant_name'];
 $father_name      = $_POST['father_name'];
 $mother_name      = $_POST['mother_name'];
@@ -33,7 +33,7 @@ $hsc_board        = $_POST['hsc_board'];
 $hsc_result       = $_POST['hsc_result'];
 $hsc_year         = $_POST['hsc_year'];
 
-// Insert Query
+// Insert Query (without nationality)
 $sql = "INSERT INTO applications 
 (applicant_name, father_name, mother_name, dob, religion, gender, mobile, email, 
 present_address, permanent_address, ssc_exam, ssc_board, ssc_result, ssc_year, 
@@ -44,7 +44,9 @@ VALUES
 '$hsc_exam', '$hsc_board', '$hsc_result', '$hsc_year')";
 
 if ($conn->query($sql) === TRUE) {
-    echo "<h2 style='color:green;'>✅ Application Submitted Successfully!</h2>";
+    // Redirect to view.php after success
+    header("Location: view.php");
+    exit();
 } else {
     echo "❌ Error: " . $conn->error;
 }

@@ -68,7 +68,7 @@
 <body>
 
 <header>
-  <h2>Government of the People’s Republic of Bangladesh</h2>
+  <h2>TUHIN CORPRATIO LIMITED </h2>
   <h3>Directorate of Primary Education</h3>
   <p>Application Form for Office Assistant Cum Computer Typist</p>
 </header>
@@ -140,8 +140,8 @@
       <label>Examination:</label>
       <select name="ssc_exam" required>
         <option value="SSC">SSC</option>
-        <option value="Dakhil">Dakhil</option>
-        <option value="Vocational">Vocational</option>
+        <option value="Dakhil">Vocatnol</option>
+        <option value="Vocational">Dakhil</option>
       </select>
     </div>
     <div class="form-group">
@@ -151,6 +151,7 @@
         <option value="Chattogram">Chattogram</option>
         <option value="Rajshahi">Rajshahi</option>
         <option value="Barisal">Barisal</option>
+        <option value="Barisal">Joshor</option>
       </select>
     </div>
     <div class="form-group">
